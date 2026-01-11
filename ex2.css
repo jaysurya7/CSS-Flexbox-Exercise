@@ -1,0 +1,27 @@
+#playing-cards{
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+
+}
+.card{
+  background-color: green;
+  display: flex;
+  justify-content: space-between;
+}
+
+.left{
+  align-self: flex-start;
+}
+
+.middle{
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.right{
+  align-self: flex-end;
+}
